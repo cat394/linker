@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="%sveltekit.assets%/favicon.png" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link
+			rel="stylesheet"
+			href="https://early.webawesome.com/webawesome@3.0.0-alpha.13/dist/styles/themes/default.css"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://early.webawesome.com/webawesome@3.0.0-alpha.13/dist/styles/webawesome.css"
+		/>
+		<script
+			type="module"
+			src="https://early.webawesome.com/webawesome@3.0.0-alpha.13/dist/webawesome.loader.js"
+		></script>
+		<script type="module">
+			await customElements.whenDefined('wa-spinner');
+		</script>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

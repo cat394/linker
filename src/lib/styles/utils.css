@@ -1,0 +1,27 @@
+.split {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 1rem;
+}
+
+.cards {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 2rem;
+}
+
+.list {
+	display: grid;
+	gap: 1rem;
+}
+
+.ellipsis {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+* {
+	--hint-text-color: #777;
+}
